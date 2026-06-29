@@ -1,0 +1,667 @@
+canonical_identifier: bkk:krp/KR3ek041/v1
+canonical_location: https://kanripo.org/bkk/KR3ek041/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 瘋門全書
+  identifiers:
+    krp: KR3ek041
+  tags:
+    kr-categories: KR3ek
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ek041.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ek041_000.yaml, hash: 'sha256:ee5a7295c342d0df8d926a7fd92fe91364912957fe6fe66485b941c37d74760e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ek041_000.markers.yaml, hash: 'sha256:0f9adb193c237c1019824138c056a7fc6dc1e8e82384f92942963b051c97730a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 205
+  label: 序一
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d3.h1s1
+    span:
+    - front
+    - 205
+    - 571
+  label: 序二
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d4.h1s1
+    span:
+    - front
+    - 571
+    - 1322
+  label: 序三
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d5.h1s1
+    span:
+    - front
+    - 1322
+    - 1938
+  label: 序四
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d6.h1s1
+    span:
+    - front
+    - 1938
+    - 2277
+  label: 序五
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d7.h1s1
+    span:
+    - body
+    - 0
+    - 1287
+  label: 述古八則
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d8.h1s1
+    span:
+    - body
+    - 1287
+    - 3620
+  label: 麻瘋二十一論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9.h1s1
+    span:
+    - body
+    - 3620
+    - 5500
+  label: 麻瘋三十六種辨症圖說
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d2
+    span:
+    - body
+    - 3630
+    - 3686
+  label: 大麻瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d3
+    span:
+    - body
+    - 3686
+    - 3770
+  label: 暑濕瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d4
+    span:
+    - body
+    - 3770
+    - 3824
+  label: 紫𤺺瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d5
+    span:
+    - body
+    - 3824
+    - 3876
+  label: 白𤺺瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d6
+    span:
+    - body
+    - 3876
+    - 3932
+  label: 紫癜瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d7
+    span:
+    - body
+    - 3932
+    - 3990
+  label: 白癜瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d8
+    span:
+    - body
+    - 3990
+    - 4054
+  label: 隱瘋內發
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d9
+    span:
+    - body
+    - 4054
+    - 4082
+  label: 干瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d10
+    span:
+    - body
+    - 4082
+    - 4125
+  label: 豬頭瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d11
+    span:
+    - body
+    - 4125
+    - 4169
+  label: 拔髮瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d12
+    span:
+    - body
+    - 4169
+    - 4217
+  label: 侵熱瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d13
+    span:
+    - body
+    - 4217
+    - 4257
+  label: 侵寒瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d14
+    span:
+    - body
+    - 4257
+    - 4293
+  label: 癩癬瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d15
+    span:
+    - body
+    - 4293
+    - 4336
+  label: 癩皮瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d16
+    span:
+    - body
+    - 4336
+    - 4376
+  label: 牛皮瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d17
+    span:
+    - body
+    - 4376
+    - 4425
+  label: 蛇皮瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d18
+    span:
+    - body
+    - 4425
+    - 4463
+  label: 牛蹄瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d19
+    span:
+    - body
+    - 4463
+    - 4510
+  label: 雞爪瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d20
+    span:
+    - body
+    - 4510
+    - 4563
+  label: 面遊瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d21
+    span:
+    - body
+    - 4563
+    - 4621
+  label: 金錢瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d22
+    span:
+    - body
+    - 4621
+    - 4673
+  label: 銀錢瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d23
+    span:
+    - body
+    - 4673
+    - 4697
+  label: 胎毒瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d24
+    span:
+    - body
+    - 4697
+    - 4737
+  label: 淫毒瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d25
+    span:
+    - body
+    - 4737
+    - 4779
+  label: 肺毒瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d26
+    span:
+    - body
+    - 4779
+    - 4814
+  label: 心毒瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d27
+    span:
+    - body
+    - 4814
+    - 4861
+  label: 肝毒瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d28
+    span:
+    - body
+    - 4861
+    - 4919
+  label: 脾毒瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d29
+    span:
+    - body
+    - 4919
+    - 4995
+  label: 腎毒瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d30
+    span:
+    - body
+    - 4995
+    - 5035
+  label: 血熱瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d31
+    span:
+    - body
+    - 5035
+    - 5089
+  label: 疹毒瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d32
+    span:
+    - body
+    - 5089
+    - 5144
+  label: 瘕毒瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d33
+    span:
+    - body
+    - 5144
+    - 5203
+  label: 軟腳瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d34
+    span:
+    - body
+    - 5203
+    - 5270
+  label: 破傷瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d35
+    span:
+    - body
+    - 5270
+    - 5313
+  label: 暗滯瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d36
+    span:
+    - body
+    - 5313
+    - 5361
+  label: 流毒瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d9d37
+    span:
+    - body
+    - 5361
+    - 5500
+  label: 感癘瘋
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d10.h1s1
+    span:
+    - body
+    - 5500
+    - 5618
+  label: 五不治輕亦可治
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d11.h1s1
+    span:
+    - body
+    - 5618
+    - 5803
+  label: 五主治
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d12.h1s1
+    span:
+    - body
+    - 5803
+    - 6204
+  label: 內治九法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d13.h1s1
+    span:
+    - body
+    - 6204
+    - 6241
+  label: 外治六法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d14.h1s1
+    span:
+    - body
+    - 6241
+    - 6474
+  label: 瘋門總論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d15.h1s1
+    span:
+    - body
+    - 6474
+    - 6621
+  label: 瘋門總藥
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d16.h1s1
+    span:
+    - body
+    - 6621
+    - 16977
+  label: 正治諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d17.h1s1
+    span:
+    - body
+    - 16977
+    - 18297
+  label: 變治諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d18.h1s1
+    span:
+    - body
+    - 18297
+    - 18717
+  label: 攻下諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d19.h1s1
+    span:
+    - body
+    - 18717
+    - 21689
+  label: 外治諸方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d20.h1s1
+    span:
+    - body
+    - 21689
+    - 21771
+  label: 針法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d21.h1s1
+    span:
+    - body
+    - 21771
+    - 21807
+  label: 灸法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d22.h1s1
+    span:
+    - body
+    - 21807
+    - 21881
+  label: 燒法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d23.h1s1
+    span:
+    - body
+    - 21881
+    - 22114
+  label: 熏洗法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d24.h1s1
+    span:
+    - body
+    - 22114
+    - 22163
+  label: 點痣法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d25.h1s1
+    span:
+    - body
+    - 22163
+    - 22321
+  label: 瘰癧爛法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d26.h1s1
+    span:
+    - body
+    - 22321
+    - 22819
+  label: 雷火針法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d26d28
+    span:
+    - body
+    - 22663
+    - 22756
+  label: 戒口歌
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d26d29
+    span:
+    - body
+    - 22756
+    - 22819
+  label: 宜食歌
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek041_jc_000-d27.h1s1
+    span:
+    - body
+    - 22819
+    - 25902
+  label: 千金方
+  type: section
+  level: 1
+hash: sha256:3a8ca8e5373ad3983cfb3271cab80750db43980648d916af90aac54e649fe7a7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
